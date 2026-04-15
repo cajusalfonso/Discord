@@ -1,0 +1,104 @@
+{
+  "DE": {
+    "titel": "Gewerbeanmeldung in Deutschland",
+    "emoji": "\ud83c\udde9\ud83c\uddea",
+    "schritte": [
+      {
+        "name": "1. Rechtsform waehlen",
+        "value": "Einzelunternehmen (am einfachsten fuer den Start), GbR, UG oder GmbH. Fuer E-Commerce-Einsteiger empfiehlt sich das Einzelunternehmen."
+      },
+      {
+        "name": "2. Gewerbeanmeldung beim Gewerbeamt",
+        "value": "Geh zu deinem oertlichen Gewerbeamt (oder online). Du brauchst: Personalausweis, ausgefuelltes Formular GewA 1. Kosten: ca. 20-65 EUR je nach Stadt."
+      },
+      {
+        "name": "3. Fragebogen zur steuerlichen Erfassung",
+        "value": "Das Finanzamt schickt dir den Fragebogen automatisch. Hier gibst du geschaetzte Umsaetze an und wahlst ggf. die Kleinunternehmerregelung (unter 22.000 EUR/Jahr)."
+      },
+      {
+        "name": "4. Steuernummer erhalten",
+        "value": "Nach 2-4 Wochen erhaeltst du deine Steuernummer vom Finanzamt. Diese brauchst du fuer Rechnungen."
+      },
+      {
+        "name": "5. IHK-Mitgliedschaft",
+        "value": "Du wirst automatisch Mitglied der IHK. Kosten: ab ca. 50 EUR/Jahr (Existenzgruender oft befreit in den ersten Jahren)."
+      },
+      {
+        "name": "6. Geschaeftskonto eroeffnen",
+        "value": "Nicht Pflicht beim Einzelunternehmen, aber dringend empfohlen. Anbieter: N26 Business, Kontist, Fyrst, Qonto."
+      },
+      {
+        "name": "7. Impressum & Datenschutz",
+        "value": "Dein Online-Shop braucht ein vollstaendiges Impressum (nach TMG) und eine Datenschutzerklaerung (DSGVO). Nutze einen Generator wie e-recht24.de."
+      }
+    ]
+  },
+  "AT": {
+    "titel": "Gewerbeanmeldung in Oesterreich",
+    "emoji": "\ud83c\udde6\ud83c\uddf9",
+    "schritte": [
+      {
+        "name": "1. Gewerbeart bestimmen",
+        "value": "E-Commerce faellt unter 'Freies Gewerbe' (Handelsgewerbe). Kein Befaehigungsnachweis noetig."
+      },
+      {
+        "name": "2. Gewerbeanmeldung bei der BH/Magistrat",
+        "value": "Online ueber das USP (Unternehmensserviceportal) oder bei der Bezirkshauptmannschaft. Kosten: ca. 50 EUR Verwaltungsabgabe."
+      },
+      {
+        "name": "3. WKO-Mitgliedschaft",
+        "value": "Automatisch Pflichtmitglied der Wirtschaftskammer (WKO). Du erhaeltst eine GISA-Nummer (Gewerbeinformationssystem Austria)."
+      },
+      {
+        "name": "4. Finanzamt-Registrierung",
+        "value": "Melde dich beim zustaendigen Finanzamt an. Bei Umsaetzen unter 35.000 EUR/Jahr kannst du die Kleinunternehmerregelung nutzen."
+      },
+      {
+        "name": "5. SVS-Anmeldung",
+        "value": "Pflichtversicherung bei der Sozialversicherung der Selbstaendigen (SVS). Beitraege ab ca. 170 EUR/Quartal."
+      },
+      {
+        "name": "6. UID-Nummer beantragen",
+        "value": "Fuer EU-weiten Handel brauchst du eine UID-Nummer (Umsatzsteuer-Identifikationsnummer). Beantragung beim Finanzamt."
+      },
+      {
+        "name": "7. Impressum & Datenschutz",
+        "value": "Impressumspflicht nach ECG und Datenschutz nach DSGVO. Auch hier gibt es Online-Generatoren als Hilfe."
+      }
+    ]
+  },
+  "CH": {
+    "titel": "Firmengruendung in der Schweiz",
+    "emoji": "\ud83c\udde8\ud83c\udded",
+    "schritte": [
+      {
+        "name": "1. Rechtsform waehlen",
+        "value": "Einzelfirma (einfachster Start, kein Mindestkapital), GmbH (CHF 20.000 Stammkapital) oder AG (CHF 100.000)."
+      },
+      {
+        "name": "2. Handelsregister-Eintrag",
+        "value": "Ab CHF 100.000 Jahresumsatz Pflicht. Bei Einzelfirma darunter freiwillig, aber empfohlen. Kosten: ca. CHF 120-400."
+      },
+      {
+        "name": "3. AHV-Anmeldung",
+        "value": "Melde dich bei der kantonalen AHV-Ausgleichskasse an. Pflicht fuer alle Selbstaendigen. Beitraege ca. 10% vom Einkommen."
+      },
+      {
+        "name": "4. Mehrwertsteuer (MWST)",
+        "value": "Ab CHF 100.000 Jahresumsatz MWST-pflichtig. Freiwillige Registrierung moeglich. Normalsatz: 8.1%."
+      },
+      {
+        "name": "5. Kantonale Bewilligungen",
+        "value": "Je nach Kanton unterschiedliche Auflagen. Pruefen ob fuer dein Produkt spezielle Bewilligungen noetig sind."
+      },
+      {
+        "name": "6. Geschaeftskonto",
+        "value": "Empfohlen bei Neon, Zak (Bank Cler), PostFinance oder einer Kantonalbank."
+      },
+      {
+        "name": "7. Impressum & Datenschutz",
+        "value": "Impressumspflicht nach OR/UWG. Datenschutz nach DSG (Schweizer Datenschutzgesetz, seit Sept. 2023 ueberarbeitet)."
+      }
+    ]
+  }
+}

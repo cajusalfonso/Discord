@@ -1,0 +1,132 @@
+{
+  "nischen": {
+    "pet": {
+      "name": "Haustier-Zubehoer",
+      "wettbewerb": "Hoch",
+      "marge": "Mittel (30-50%)",
+      "potenzial": "Sehr gross - Haustierbesitzer geben gerne Geld aus",
+      "tipps": [
+        "Fokussiere dich auf eine Tierart (z.B. nur Hunde)",
+        "Personalisierte Produkte (Name auf Halsband) haben hoehere Margen",
+        "Abo-Modelle fuer Futter/Snacks funktionieren gut"
+      ],
+      "content_ideen": [
+        "Haustier-Pflege Tipps auf Instagram Reels",
+        "User-Generated Content mit Kundenfotos",
+        "Saisonale Produkte (Winter-Maentel, Sommer-Pools)"
+      ]
+    },
+    "fitness": {
+      "name": "Fitness & Home-Gym",
+      "wettbewerb": "Hoch",
+      "marge": "Mittel (25-45%)",
+      "potenzial": "Stabil mit saisonalen Peaks (Januar, Fruehling)",
+      "tipps": [
+        "Resistance Bands und kleine Geraete haben gute Margen",
+        "Ernaehrungszusaetze sind ein Abo-faehiger Markt",
+        "Yoga/Pilates Nische weniger umkaempft als Bodybuilding"
+      ],
+      "content_ideen": [
+        "Workout-Videos mit deinen Produkten",
+        "Vorher/Nachher Transformationen (mit Einwilligung)",
+        "Fitness-Challenges auf TikTok"
+      ]
+    },
+    "nachhaltigkeit": {
+      "name": "Nachhaltige Produkte / Eco",
+      "wettbewerb": "Mittel",
+      "marge": "Hoch (40-70%)",
+      "potenzial": "Wachsend - starker Trend im DACH-Raum",
+      "tipps": [
+        "Zertifizierungen erhoehen Vertrauen (Bio, Fair Trade)",
+        "Wiederverwendbare Alltagsprodukte sind Dauerbrenner",
+        "Storytelling ueber Nachhaltigkeit ist entscheidend"
+      ],
+      "content_ideen": [
+        "Behind-the-Scenes der Produktion",
+        "Plastik-Spar-Rechner",
+        "Kooperationen mit Umwelt-Influencern"
+      ]
+    },
+    "baby": {
+      "name": "Baby & Kleinkind",
+      "wettbewerb": "Mittel",
+      "marge": "Hoch (40-60%)",
+      "potenzial": "Emotional getrieben - Eltern sparen nicht am Kind",
+      "tipps": [
+        "Bio/oeko-zertifizierte Produkte bevorzugt",
+        "Personalisierte Geschenke (Geburt, Taufe) sehr beliebt",
+        "Sicherheitszertifizierungen sind Pflicht (CE-Kennzeichnung)"
+      ],
+      "content_ideen": [
+        "Eltern-Ratgeber Content",
+        "Meilenstein-Karten und Foto-Zubehoer",
+        "Kooperationen mit Mama-Bloggerinnen"
+      ]
+    },
+    "gaming": {
+      "name": "Gaming-Zubehoer",
+      "wettbewerb": "Hoch",
+      "marge": "Niedrig bis Mittel (15-35%)",
+      "potenzial": "Riesige Zielgruppe, aber preissensitiv",
+      "tipps": [
+        "LED-Beleuchtung und Desk-Setup Zubehoer funktionieren",
+        "Custom Controller/Skins als Nischenprodukt",
+        "Gaming-Snacks/Drinks als Verbrauchsgut"
+      ],
+      "content_ideen": [
+        "Setup-Tours auf YouTube/TikTok",
+        "Gaming-Turniere sponsoren",
+        "Streamer-Kooperationen"
+      ]
+    },
+    "home": {
+      "name": "Home & Deko",
+      "wettbewerb": "Mittel",
+      "marge": "Hoch (50-70%)",
+      "potenzial": "Sehr gut fuer Print-on-Demand und Eigenmarken",
+      "tipps": [
+        "Saisonale Deko (Weihnachten, Ostern) bringt Peaks",
+        "Minimalismus-Trend nutzen",
+        "Personalisierte Wandbilder/Poster haben Top-Margen"
+      ],
+      "content_ideen": [
+        "Room-Makeover Videos",
+        "Pinterest als Hauptkanal nutzen",
+        "Saisonale Styling-Guides"
+      ]
+    },
+    "tech": {
+      "name": "Tech-Gadgets & Zubehoer",
+      "wettbewerb": "Hoch",
+      "marge": "Niedrig bis Mittel (15-30%)",
+      "potenzial": "Schnelllebig - immer neue Trends",
+      "tipps": [
+        "Phone-Cases mit eigenem Design (Print-on-Demand)",
+        "Kabel-Management und Desk-Organisation",
+        "Neue Apple/Samsung Releases als Trigger nutzen"
+      ],
+      "content_ideen": [
+        "Unboxing und Review Videos",
+        "Vergleichstests",
+        "Lifehack-Content mit Gadgets"
+      ]
+    },
+    "beauty": {
+      "name": "Beauty & Skincare",
+      "wettbewerb": "Sehr hoch",
+      "marge": "Sehr hoch (60-80%)",
+      "potenzial": "Riesig, aber Regulierung beachten (Kosmetikverordnung)",
+      "tipps": [
+        "Eigenmarke/Private Label fuer beste Margen",
+        "Naturkosmetik im DACH-Raum besonders gefragt",
+        "Achtung: CPNP-Registrierung fuer EU Pflicht!"
+      ],
+      "content_ideen": [
+        "Skincare-Routinen auf TikTok/Instagram",
+        "Vorher/Nachher mit echten Kunden",
+        "Ingredient-Education Content"
+      ]
+    }
+  }
+}

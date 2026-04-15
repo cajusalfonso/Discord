@@ -1,0 +1,123 @@
+{
+  "trends": [
+    [
+      {
+        "name": "KI-gestuetzte Produkte",
+        "beschreibung": "Smart-Home Gadgets, KI-Lernspielzeug und AI-Tools erleben gerade einen Boom. Besonders beliebt: KI-gestuetzte Sprachassistenten und smarte Haushaltshelfer.",
+        "potenzial": "Hoch"
+      },
+      {
+        "name": "Refurbished Elektronik",
+        "beschreibung": "Aufbereitete Elektronik wird immer beliebter. Nachhaltigkeit trifft auf Sparsamkeit. Besonders iPhones, MacBooks und Gaming-Konsolen.",
+        "potenzial": "Mittel-Hoch"
+      },
+      {
+        "name": "Personalisierte Geschenke",
+        "beschreibung": "Von gravierten Schmueckstuecken bis zu personalisierten Fotobuchern. Print-on-Demand macht den Einstieg einfach.",
+        "potenzial": "Mittel"
+      }
+    ],
+    [
+      {
+        "name": "Wellness & Self-Care",
+        "beschreibung": "Aromatherapie, Meditationszubehoer und Schlaf-Optimierung sind im Aufwind. Die Zielgruppe ist bereit, fuer Qualitaet zu zahlen.",
+        "potenzial": "Hoch"
+      },
+      {
+        "name": "Nachhaltige Mode",
+        "beschreibung": "Second-Hand, Upcycling und Bio-Baumwolle. Besonders Gen Z kauft bewusster. Eigenmarken mit Nachhaltigkeits-Story performen stark.",
+        "potenzial": "Mittel-Hoch"
+      },
+      {
+        "name": "Outdoor & Vanlife",
+        "beschreibung": "Camping-Zubehoer, tragbare Solaranlagen und Van-Ausbau Zubehoer. Starke Community auf YouTube und Instagram.",
+        "potenzial": "Mittel"
+      }
+    ],
+    [
+      {
+        "name": "Functional Food & Supplements",
+        "beschreibung": "Proteinriegel, Nootropics und Superfoods. Abo-Modelle funktionieren hervorragend. DACH-Markt waechst jaehrlich um 8-12%.",
+        "potenzial": "Hoch"
+      },
+      {
+        "name": "Home-Office Ausstattung",
+        "beschreibung": "Ergonomische Stühle, Stehschreibtische und Desk-Organisation. Hybrides Arbeiten bleibt, der Markt ist stabil.",
+        "potenzial": "Mittel"
+      },
+      {
+        "name": "Kinderbekleidung (Bio)",
+        "beschreibung": "Bio-zertifizierte Kindermode mit verspielten Designs. Eltern achten zunehmend auf Schadstoffe und faire Produktion.",
+        "potenzial": "Mittel-Hoch"
+      }
+    ],
+    [
+      {
+        "name": "DIY & Handwerk",
+        "beschreibung": "Sticksets, Toepfer-Zubehoer und Makramee. Der Kreativ-Trend haelt an. Content-getriebener Verkauf ueber Pinterest und TikTok.",
+        "potenzial": "Mittel"
+      },
+      {
+        "name": "Elektromobilitaet Zubehoer",
+        "beschreibung": "Ladekabel, E-Bike Zubehoer und E-Scooter Parts. Der Markt waechst mit der E-Auto Verbreitung.",
+        "potenzial": "Hoch"
+      },
+      {
+        "name": "Premium Kuechengadgets",
+        "beschreibung": "Sous-Vide, Fermentier-Sets und japanische Messer. Food-Content auf Social Media treibt die Nachfrage.",
+        "potenzial": "Mittel-Hoch"
+      }
+    ],
+    [
+      {
+        "name": "Achtsamkeit & Journaling",
+        "beschreibung": "Dankbarkeits-Tagebuecher, Habit-Tracker und Meditations-Zubehoer. Niedrige Herstellungskosten, hohe Margen bei Print-Produkten.",
+        "potenzial": "Mittel"
+      },
+      {
+        "name": "Pflanzen & Indoor-Gaertnern",
+        "beschreibung": "Hydroponik-Systeme, seltene Zimmerpflanzen und Pflanzenpflege-Sets. Die 'Plant Parent' Community waechst stetig.",
+        "potenzial": "Mittel-Hoch"
+      },
+      {
+        "name": "Reise-Zubehoer (Kompakt)",
+        "beschreibung": "Packing Cubes, Reise-Adapter und kompakte Hygieneartikel. Reisebranche erholt sich, Nachfrage steigt.",
+        "potenzial": "Mittel"
+      }
+    ],
+    [
+      {
+        "name": "Digitale Produkte",
+        "beschreibung": "Canva-Templates, Notion-Vorlagen und Online-Kurse. Keine Versandkosten, 90%+ Marge. Perfekt als Ergaenzung zum physischen Shop.",
+        "potenzial": "Sehr Hoch"
+      },
+      {
+        "name": "Sport-Ernaehrung",
+        "beschreibung": "Kreatin, EAAs und Proteinpulver. Eigenmarke mit Private Label bietet die besten Margen. Abo-Modell ist Standard.",
+        "potenzial": "Hoch"
+      },
+      {
+        "name": "Smart-Home Beleuchtung",
+        "beschreibung": "LED-Strips, smarte Lampen und Ambient Lighting. Gaming- und Interior-Community als Zielgruppe. TikTok als Hauptkanal.",
+        "potenzial": "Mittel"
+      }
+    ],
+    [
+      {
+        "name": "Hunde-Premium-Produkte",
+        "beschreibung": "Orthopädische Betten, Bio-Leckerlis und GPS-Tracker. Hundebesitzer geben durchschnittlich 1.200 EUR/Jahr fuer ihren Hund aus.",
+        "potenzial": "Hoch"
+      },
+      {
+        "name": "Minimalistische Accessoires",
+        "beschreibung": "Schlichter Schmuck, Leder-Geldboersen und hochwertige Basics. Less-is-more Trend im DACH-Raum stark.",
+        "potenzial": "Mittel"
+      },
+      {
+        "name": "Lernspielzeug (STEM)",
+        "beschreibung": "Robotik-Bausaetze, Experimentier-Kaesten und Coding-Spielzeug. Eltern investieren gerne in Bildung. CE-Kennzeichnung Pflicht!",
+        "potenzial": "Mittel-Hoch"
+      }
+    ]
+  ]
+}

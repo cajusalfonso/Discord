@@ -1,0 +1,34 @@
+{
+  "faq": [
+    {
+      "keywords": ["kleinunternehmer", "kleinunternehmerregelung", "19"],
+      "frage": "Was ist die Kleinunternehmerregelung?",
+      "antwort": "Die Kleinunternehmerregelung (DE: Paragraph 19 UStG) befreit dich von der Umsatzsteuer, wenn dein Umsatz im Vorjahr unter 22.000 EUR lag und im laufenden Jahr voraussichtlich unter 50.000 EUR bleibt.\n\n**Vorteile:** Keine USt auf Rechnungen, weniger Buchhaltungsaufwand.\n**Nachteile:** Kein Vorsteuerabzug moeglich (z.B. bei Wareneinkauf).\n\n**AT:** Grenze liegt bei 35.000 EUR/Jahr.\n**CH:** Keine vergleichbare Regelung, MWST-Pflicht ab CHF 100.000."
+    },
+    {
+      "keywords": ["umsatzsteuer", "ust", "mehrwertsteuer", "mwst"],
+      "frage": "Wie funktioniert die Umsatzsteuer im E-Commerce?",
+      "antwort": "Als E-Commerce-Haendler musst du auf deine Produkte Umsatzsteuer (USt) berechnen:\n\n**DE:** 19% (Regelsatz) bzw. 7% (ermaessigt, z.B. Buecher)\n**AT:** 20% (Regelsatz) bzw. 10% (ermaessigt)\n**CH:** 8.1% (Normalsatz) bzw. 2.6% (ermaessigt)\n\nBei EU-weitem Versand: Beachte die OSS-Regelung (One-Stop-Shop) fuer Lieferschwellen."
+    },
+    {
+      "keywords": ["betriebsausgaben", "absetzen", "abschreiben", "kosten"],
+      "frage": "Was kann ich als Betriebsausgabe absetzen?",
+      "antwort": "Typische Betriebsausgaben im E-Commerce:\n\n- **Wareneinkauf** (dein groesster Posten)\n- **Shopify/Plattform-Gebuehren** (monatliche Kosten)\n- **Versandkosten** (Porto, Verpackung)\n- **Marketing** (Facebook Ads, Google Ads, Influencer)\n- **Software/Tools** (Canva, Oberlo, Analytics-Tools)\n- **Homeoffice-Pauschale** (bis 1.260 EUR/Jahr in DE)\n- **Fortbildung** (Kurse, Buecher, Coachings)\n- **Telefon & Internet** (anteilig)\n\nAlle Belege aufbewahren! Aufbewahrungsfrist: 10 Jahre (DE)."
+    },
+    {
+      "keywords": ["rechnung", "rechnungen", "pflichtangaben"],
+      "frage": "Welche Pflichtangaben muss eine Rechnung haben?",
+      "antwort": "Pflichtangaben auf Rechnungen (DE nach Paragraph 14 UStG):\n\n1. Vollstaendiger Name und Anschrift (Leistender & Empfaenger)\n2. Steuernummer oder USt-IdNr.\n3. Rechnungsdatum\n4. Fortlaufende Rechnungsnummer\n5. Art und Menge der Lieferung\n6. Zeitpunkt der Lieferung\n7. Nettobetrag\n8. USt-Satz und -Betrag\n9. Bruttobetrag\n\nBei Kleinunternehmerregelung: Hinweis 'Gemaess Paragraph 19 UStG wird keine Umsatzsteuer berechnet.'"
+    },
+    {
+      "keywords": ["euar", "einnahmen", "ueberschuss", "buchhaltung"],
+      "frage": "Brauche ich eine richtige Buchhaltung?",
+      "antwort": "Als Einzelunternehmer/Kleingewerbetreibender reicht die **Einnahmen-Ueberschuss-Rechnung (EUAR)**:\n\n- Einfache Gegenuberstellung: Einnahmen minus Ausgaben\n- Kein Jahresabschluss noetig\n- Tools: sevDesk, lexoffice, FastBill\n\n**Ab wann doppelte Buchfuehrung?**\n- Umsatz ueber 600.000 EUR/Jahr oder Gewinn ueber 60.000 EUR/Jahr\n- Bei Kapitalgesellschaften (UG, GmbH) immer Pflicht"
+    },
+    {
+      "keywords": ["steuerberater", "beratung", "hilfe"],
+      "frage": "Brauche ich einen Steuerberater?",
+      "antwort": "**Empfohlen, aber nicht Pflicht** fuer Einzelunternehmer.\n\nEin Steuerberater lohnt sich besonders wenn:\n- Du ueber die Kleinunternehmergrenze kommst\n- Du international verkaufst (EU/Drittland)\n- Du eine UG/GmbH gruendest\n- Du unsicher bei der Umsatzsteuer bist\n\n**Kosten:** Ab ca. 80-150 EUR/Monat fuer laufende Buchhaltung.\n**Tipp:** Viele Steuerberater bieten kostenlose Erstgespraeche an."
+    }
+  ]
+}
